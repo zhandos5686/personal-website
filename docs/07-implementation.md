@@ -15,7 +15,7 @@ Context engineering: the assistant always worked with the requirement IDs, the d
 
 ## 2. Repository
 
-- Repository: [TODO: https://github.com/zhandos5686/personal-website]
+- Repository: https://github.com/zhandos5686/personal-website
 - Commit history follows the tasks:
 
 | Commit | Content |

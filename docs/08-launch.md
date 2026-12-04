@@ -20,7 +20,7 @@
 | Final commit | [TODO: `git rev-parse --short HEAD`] |
 | Release tag | `v1.0` [TODO: `git tag -a v1.0 -m "TSIS 1 submission"`] |
 | Launch date | [TODO: 2026-12-0X] |
-| Repository | [TODO: GitHub URL] |
+| Repository | https://github.com/zhandos5686/personal-website |
 
 ## 3. Launch evidence (screenshots)
 
