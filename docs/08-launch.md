@@ -3,8 +3,8 @@
 ## 1. Deployment steps
 
 1. Created a free InfinityFree account and the free subdomain **zhandos-makhanbetzhan.freepage.cc**. No domain or hosting was bought.
-2. Activated the free SSL certificate in the control panel. **[TODO: date when the certificate became active]**
-3. Uploaded the release to `htdocs/` with **[TODO: File Manager / FileZilla FTP]**. Uploaded:
+2. HTTPS: InfinityFree no longer issues separate certificates for free subdomains; they are covered automatically by the host's system-wide certificate. HTTPS worked on 2026-12-04 without extra steps.
+3. Uploaded the release to `htdocs/` with the InfinityFree **File Manager** ("Upload & Extract" of one ZIP, so the folder structure was kept), then deleted the host's placeholder `index2.html`. Uploaded:
    - all `*.html` pages;
    - the `css/`, `js/`, `i18n/` and `assets/` folders;
    - `.htaccess`.
@@ -17,9 +17,9 @@
 | Item | Value |
 |------|-------|
 | Public URL | https://zhandos-makhanbetzhan.freepage.cc |
-| Final commit | [TODO: `git rev-parse --short HEAD`] |
-| Release tag | `v1.0` [TODO: `git tag -a v1.0 -m "TSIS 1 submission"`] |
-| Launch date | [TODO: 2026-12-0X] |
+| Final commit (deployed site files) | `b2d1f72` |
+| Release tag | `v1.0` |
+| Launch date | 2026-12-04 |
 | Repository | https://github.com/zhandos5686/personal-website |
 
 ## 3. Launch evidence (screenshots)
@@ -38,5 +38,5 @@
 - **Anti-bot check.** The free plan shows a short JavaScript check on the first visit. Automated tools without JavaScript (some link checkers, `curl`) see the check page, not the site.
 - **No PHP `mail()`.** The contact form therefore opens the visitor's e-mail app (D-03).
 - **Daily hit limits and ads.** The free plan has limits on daily hits and processes. Ads may appear on the host's own error pages, but not on my pages.
-- **Response headers.** `mod_headers` may be disabled. The security headers in `.htaccess` are then ignored. **[TODO: check with browser DevTools → Network → Response Headers]**
-- **SSL timing.** The free SSL certificate can take some time to issue after the domain is added.
+- **Response headers.** `mod_headers` may be disabled. The security headers in `.htaccess` would then be ignored. Checked on 2026-12-04: all five headers (CSP, X-Content-Type-Options, Referrer-Policy, X-Frame-Options, Permissions-Policy) are sent by the live site.
+- **SSL.** Custom certificates are not available for free subdomains; the host's shared certificate is used.

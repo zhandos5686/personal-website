@@ -39,14 +39,14 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | T-09 Form: invalid e-mail | name ok, e-mail `bad@`, message ok (KK) | Only e-mail error | Only e-mail error in Kazakh | ✅ |
 | T-10 Form: valid | Valid data | E-mail app opens with subject/body | Shows "e-mail not available yet" because the public address is not set | ⏳ after e-mail is set |
 | T-11 Errors follow language | Errors shown, switched RU → KK | Errors re-translated | Re-translated | ✅ |
-| T-12 404 page | Opened `/404.html?lang=ru` locally | Translated page, link Home | OK. Server rule (`ErrorDocument`) is tested on hosting | ✅ local / ⏳ host |
+| T-12 404 page | Opened `/404.html?lang=ru` locally | Translated page, link Home | OK locally. Live site 2026-12-04: `/no-such-page` returns status 404 with the custom page | ✅ |
 | T-13 Kazakh typography | KK version of Courses at 375 px | Kazakh letters render in the same sans-serif font | 1st run: serif fallback for `lang="kk"` → **DEF-01**; after fix OK | ✅ after fix |
 | T-14 Themes | Light and dark system theme | Readable, consistent | OK (screenshots) | ✅ |
 | T-15 Without JavaScript | `noscript.css` + English text in HTML | Content in English, navigation visible | Verified by code review and S-08/S-11 | ✅ |
 | T-16 Cross-browser | Chrome, Firefox, Edge desktop; Safari/Chrome on phone | Same behaviour | | ⏳ manual |
 | T-17 Lighthouse | Chrome DevTools → Lighthouse (mobile) on the live URL | Accessibility ≥ 90, Performance ≥ 85 | | ⏳ manual |
-| T-18 HTTPS | Open `http://` address of the live site | 301 to `https://`, valid certificate | | ⏳ host |
-| T-19 Live Cyrillic/UTF-8 | Open all 3 languages on the live site | No broken characters | | ⏳ host |
+| T-18 HTTPS | Open `http://` address of the live site | 301 to `https://`, valid certificate | 2026-12-04: `http://` redirected to `https://`, certificate valid (InfinityFree system-wide certificate) | ✅ |
+| T-19 Live Cyrillic/UTF-8 | Open all 3 languages on the live site | No broken characters | 2026-12-04: Home in kk (`<html lang="kk">`, ә ғ қ ң ө ұ ү і shown in Segoe UI), Courses in ru, Contact in en; no console or CSP errors | ✅ |
 | T-20 User test | Another person completes 4 tasks (find KBTU major, switch to Kazakh, open a project on GitHub, find Telegram) on their phone | Done without help | | ⏳ manual |
 
 ## 3. Requirements traceability
@@ -69,8 +69,8 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | AC-14 | NFR-01 | T-06 | ✅ |
 | AC-15 | NFR-03 | T-07 | ✅ |
 | AC-16 | NFR-03 | S-02, S-03, S-05, S-06 | ✅ |
-| AC-17 | FR-12 | T-12 | ✅ local / ⏳ host |
-| — | NFR-05 Security | S-07, T-18, review R-4/R-5 | ⏳ host |
+| AC-17 | FR-12 | T-12 | ✅ |
+| — | NFR-05 Security | S-07, T-18, review R-4/R-5 | ✅ |
 | — | NFR-06 Performance | S-12, T-17 | ⏳ Lighthouse |
 | — | NFR-09 Compatibility | T-16 | ⏳ |
 
@@ -88,7 +88,7 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 
 | Area | Status |
 |------|--------|
-| HTTPS | `.htaccess` forces HTTPS (also behind InfinityFree proxy via `X-Forwarded-Proto`); free SSL must be activated in the control panel → T-18 |
+| HTTPS | `.htaccess` forces HTTPS (also behind InfinityFree proxy via `X-Forwarded-Proto`); free subdomains use InfinityFree's automatic system-wide certificate → T-18 ✅. Live check 2026-12-04: CSP, X-Content-Type-Options, Referrer-Policy, X-Frame-Options and Permissions-Policy headers are sent; `/docs/` returns 404 |
 | Input validation | Client-side validation of length and e-mail format; line breaks removed from the name before it goes into the subject; values only URL-encoded into `mailto:`; nothing reaches the server |
 | XSS | Translations and messages inserted only with `textContent`/`setAttribute` (S-07); CSP `script-src 'self'; style-src 'self'` in `.htaccess` |
 | Secrets | No API keys, passwords or FTP credentials in the repository; `.gitignore` excludes `.env` and `ftp-credentials*` |
