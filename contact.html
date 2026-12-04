@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.contact.title">Contact — Zhandos Makhanbetzhan</title>
+  <meta name="description" content="How to contact Zhandos Makhanbetzhan, and the privacy statement of this website." data-i18n-attr="content:meta.contact.desc">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+  <script src="js/contact-form.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZM</span>
+        <span class="brand-name" data-i18n="site.name">Zhandos Makhanbetzhan</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="true">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label" data-i18n="nav.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="education.html"><span data-i18n="nav.education">Education</span></a></li>
+          <li><a href="courses.html"><span data-i18n="nav.courses">Courses</span></a></li>
+          <li><a href="activities.html"><span data-i18n="nav.activities">Activities</span></a></li>
+          <li><a href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
+          <li><a href="contact.html" aria-current="page"><span data-i18n="nav.contact">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container page-head">
+      <h1 data-i18n="contact.title">Contact</h1>
+      <p class="lead" data-i18n="contact.intro">The fastest way to reach me is Telegram or LinkedIn. You can also prepare an e-mail with the form below.</p>
+    </section>
+
+    <div class="container section contact-grid">
+      <section aria-labelledby="links-title">
+        <h2 id="links-title" data-i18n="contact.linksTitle">Find me online</h2>
+        <ul class="contact-links">
+          <li><a href="https://t.me/zhankenti"><span class="cl-label">Telegram</span><span class="cl-value">@zhankenti</span></a></li>
+          <li><a href="https://www.linkedin.com/in/zhandos-makhanbetzhan-5545ab32a/"><span class="cl-label">LinkedIn</span><span class="cl-value">zhandos-makhanbetzhan</span></a></li>
+          <li><a href="https://github.com/zhandos5686"><span class="cl-label">GitHub</span><span class="cl-value">zhandos5686</span></a></li>
+          <li><a href="https://leetcode.com/u/zhandos5686/"><span class="cl-label">LeetCode</span><span class="cl-value">zhandos5686</span></a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="form-title">
+        <h2 id="form-title" data-i18n="form.title">Write an e-mail</h2>
+        <form id="contact-form" class="form" novalidate>
+          <div class="field">
+            <label for="cf-name" data-i18n="form.name">Your name</label>
+            <input id="cf-name" name="name" type="text" autocomplete="name" maxlength="80" required aria-describedby="cf-name-error">
+            <p class="field-error" id="cf-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="cf-email" data-i18n="form.email">Your e-mail</label>
+            <input id="cf-email" name="email" type="email" autocomplete="email" maxlength="120" required aria-describedby="cf-email-error">
+            <p class="field-error" id="cf-email-error"></p>
+          </div>
+          <div class="field">
+            <label for="cf-message" data-i18n="form.message">Message</label>
+            <textarea id="cf-message" name="message" rows="6" maxlength="2000" required aria-describedby="cf-message-error"></textarea>
+            <p class="field-error" id="cf-message-error"></p>
+          </div>
+          <button class="btn btn-primary" type="submit" data-i18n="form.send">Open in my e-mail app</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+          <p class="form-hint muted" data-i18n="form.hint">The form does not send anything by itself. It checks the fields and opens your own e-mail app with the message filled in.</p>
+        </form>
+        <div hidden>
+          <span data-i18n="form.err.nameRequired">Please enter your name.</span><span data-i18n="form.err.nameLength">The name must be 2 to 80 characters long.</span><span data-i18n="form.err.emailRequired">Please enter your e-mail address.</span>
+          <span data-i18n="form.err.emailInvalid">This does not look like an e-mail address, for example name@example.com.</span><span data-i18n="form.err.messageRequired">Please write a message.</span><span data-i18n="form.err.messageLength">The message must be 10 to 2,000 characters long.</span>
+          <span data-i18n="form.status.fix">Please correct the highlighted fields.</span><span data-i18n="form.status.opening">Your e-mail app should open now. If nothing happens, write to me on Telegram.</span><span data-i18n="form.status.noEmail">E-mail contact is not available yet. Please write to me on Telegram or LinkedIn.</span><span data-i18n="form.subject">Message from your website</span>
+        </div>
+      </section>
+    </div>
+
+    <section id="privacy" class="container section prose" aria-labelledby="privacy-title">
+      <h2 id="privacy-title" data-i18n="privacy.title">Privacy</h2>
+      <p data-i18n="privacy.p1">This website does not use cookies, analytics or trackers and does not store anything about visitors.</p>
+      <p data-i18n="privacy.p2">The contact form only opens your own e-mail app: nothing is sent to or saved on this server. Your language choice is remembered only in your browser (localStorage).</p>
+      <p data-i18n="privacy.p3">I publish only information I am comfortable sharing: no grades, documents, address or phone number.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> <span data-i18n="site.name">Zhandos Makhanbetzhan</span></p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/zhandos5686">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/zhandos-makhanbetzhan-5545ab32a/">LinkedIn</a></li>
+        <li><a href="https://t.me/zhankenti">Telegram</a></li>
+        <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+      </ul>
+      <p class="footer-note" data-i18n="footer.note">Designed and built with an AI coding assistant and checked by me. Hosted on InfinityFree.</p>
+    </div>
+  </footer>
+</body>
+</html>

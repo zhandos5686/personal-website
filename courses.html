@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.courses.title">Completed courses — Zhandos Makhanbetzhan</title>
+  <meta name="description" content="Courses completed at KBTU, grouped by semester, with a short description of each." data-i18n-attr="content:meta.courses.desc">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZM</span>
+        <span class="brand-name" data-i18n="site.name">Zhandos Makhanbetzhan</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="true">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label" data-i18n="nav.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="education.html"><span data-i18n="nav.education">Education</span></a></li>
+          <li><a href="courses.html" aria-current="page"><span data-i18n="nav.courses">Courses</span></a></li>
+          <li><a href="activities.html"><span data-i18n="nav.activities">Activities</span></a></li>
+          <li><a href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
+          <li><a href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container page-head">
+      <h1 data-i18n="courses.title">Completed courses</h1>
+      <p class="lead" data-i18n="courses.intro">Subjects I have completed at KBTU, grouped by semester, with what each one was about. Grades are intentionally not published.</p>
+    </section>
+
+    <section class="container section semester" aria-labelledby="sem-f24">
+      <h2 id="sem-f24" data-i18n="sem.f24">Fall 2024</h2>
+      <ul class="course-grid">
+          <li class="course reveal"><span class="course-code">CSCI1103</span><h3 data-i18n="c.pp1.n">Principles of Programming I</h3><p data-i18n="c.pp1.d">Programming fundamentals in Python: variables, conditions, loops, functions, lists and dictionaries.</p></li>
+          <li class="course reveal"><span class="course-code">MAT1245</span><h3 data-i18n="c.calc1.n">Calculus 1</h3><p data-i18n="c.calc1.d">Limits, derivatives and their applications, introduction to integrals.</p></li>
+          <li class="course reveal"><span class="course-code">MATH1203</span><h3 data-i18n="c.linalg.n">Linear Algebra for Engineers</h3><p data-i18n="c.linalg.d">Matrices, systems of linear equations, vector spaces and eigenvalues — the maths behind machine learning.</p></li>
+          <li class="course reveal"><span class="course-code">INFT1101</span><h3 data-i18n="c.ict.n">Information and Communication Technologies</h3><p data-i18n="c.ict.d">How computers, networks and the internet work, and digital tools for working with data.</p></li>
+          <li class="course reveal"><span class="course-code">HUM1101</span><h3 data-i18n="c.hist.n">History of Kazakhstan</h3><p data-i18n="c.hist.d">The history of Kazakhstan from ancient times to independence.</p></li>
+          <li class="course reveal"><span class="course-code">LAN1197</span><h3 data-i18n="c.eng.n">Foreign Language: English (Intermediate B1)</h3><p data-i18n="c.eng1.d">Academic reading, writing and speaking in English.</p></li>
+      </ul>
+    </section>
+
+    <section class="container section semester" aria-labelledby="sem-s25">
+      <h2 id="sem-s25" data-i18n="sem.s25">Spring 2025</h2>
+      <ul class="course-grid">
+          <li class="course reveal"><span class="course-code">CSCI1204</span><h3 data-i18n="c.pp2.n">Principles of Programming II</h3><p data-i18n="c.pp2.d">Python in more depth: files and modules, object-oriented basics and small applications.</p></li>
+          <li class="course reveal"><span class="course-code">CSCI1102</span><h3 data-i18n="c.discrete.n">Discrete Structures</h3><p data-i18n="c.discrete.d">Logic, sets, relations, combinatorics and graphs.</p></li>
+          <li class="course reveal"><span class="course-code">MAT1246</span><h3 data-i18n="c.calc2.n">Calculus 2</h3><p data-i18n="c.calc2.d">Integration techniques, sequences and series.</p></li>
+          <li class="course reveal"><span class="course-code">HUM1141</span><h3 data-i18n="c.socpol.n">Module of Socio-Political Knowledge</h3><p data-i18n="c.socpol.d">Political science, sociology, cultural studies and psychology.</p></li>
+          <li class="course reveal"><span class="course-code">LAN1197</span><h3 data-i18n="c.eng.n">Foreign Language: English (Intermediate B1)</h3><p data-i18n="c.eng2.d">Second part of the course: more academic writing and speaking practice.</p></li>
+      </ul>
+    </section>
+
+    <section class="container section semester" aria-labelledby="sem-f25">
+      <h2 id="sem-f25" data-i18n="sem.f25">Fall 2025</h2>
+      <ul class="course-grid">
+          <li class="course reveal"><span class="course-code">CSCI2105</span><h3 data-i18n="c.ads.n">Algorithms and Data Structures</h3><p data-i18n="c.ads.d">Sorting and searching, trees, graphs, hashing and complexity analysis.</p></li>
+          <li class="course reveal"><span class="course-code">CSCI2104</span><h3 data-i18n="c.db.n">Databases</h3><p data-i18n="c.db.d">The relational model, SQL queries, database design and normalisation.</p></li>
+          <li class="course reveal"><span class="course-code">STAT2201</span><h3 data-i18n="c.stat.n">Statistics</h3><p data-i18n="c.stat.d">Probability, distributions, estimation and hypothesis testing.</p></li>
+          <li class="course reveal"><span class="course-code">CSCI3115</span><h3 data-i18n="c.arch.n">Computer Systems Architecture</h3><p data-i18n="c.arch.d">How the processor, memory and input/output work at the hardware level.</p></li>
+          <li class="course reveal"><span class="course-code">LAN1119</span><h3 data-i18n="c.rus.n">Russian Language</h3><p data-i18n="c.rus.d">Russian for academic and professional communication.</p></li>
+          <li class="course reveal"><span class="course-code">PHE108</span><h3 data-i18n="c.pe.n">Physical Education</h3><p data-i18n="c.pe.d">Sport and a healthy lifestyle.</p></li>
+      </ul>
+    </section>
+
+    <section class="container section semester" aria-labelledby="sem-s26">
+      <h2 id="sem-s26" data-i18n="sem.s26">Spring 2026</h2>
+      <ul class="course-grid">
+          <li class="course reveal"><span class="course-code">CSCI3237</span><h3 data-i18n="c.iml.n">Introduction to Machine Learning</h3><p data-i18n="c.iml.d">Supervised learning, model evaluation and practice with scikit-learn.</p></li>
+          <li class="course reveal"><span class="course-code">INFT2205</span><h3 data-i18n="c.web.n">Web Development</h3><p data-i18n="c.web.d">Full-stack web development. Our team built an English learning platform with Django REST Framework and Angular.</p></li>
+          <li class="course reveal"><span class="course-code">CSCI2106</span><h3 data-i18n="c.oop.n">Object-Oriented Programming and Design</h3><p data-i18n="c.oop.d">Classes, inheritance, polymorphism, design principles and patterns.</p></li>
+          <li class="course reveal"><span class="course-code">INFT2102</span><h3 data-i18n="c.net.n">IT Infrastructure and Computer Networks</h3><p data-i18n="c.net.d">Network models, TCP/IP, addressing, routing and the infrastructure behind IT services.</p></li>
+          <li class="course reveal"><span class="course-code">LAN1176</span><h3 data-i18n="c.kaz.n">Professional Kazakh Language (C2)</h3><p data-i18n="c.kaz.d">Kazakh for professional and academic communication.</p></li>
+          <li class="course reveal"><span class="course-code">PHE108</span><h3 data-i18n="c.pe.n">Physical Education</h3><p data-i18n="c.pe.d">Sport and a healthy lifestyle.</p></li>
+      </ul>
+    </section>
+
+    <section class="container section semester" aria-labelledby="sem-f26">
+      <h2 id="sem-f26" data-i18n="sem.f26">Fall 2026 — in progress</h2>
+      <p class="muted" data-i18n="courses.f26note">These courses are not finished yet.</p>
+      <ul class="course-grid">
+          <li class="course course-now"><span class="course-code">CSCI3234</span><h3 data-i18n="c.ml.n">Machine Learning</h3></li>
+          <li class="course course-now"><span class="course-code">CSCI2208</span><h3 data-i18n="c.tools.n">Software Development Tools</h3></li>
+          <li class="course course-now"><span class="course-code">INFT4111</span><h3 data-i18n="c.cyber.n">Fundamentals of Cybersecurity</h3></li>
+          <li class="course course-now"><span class="course-code">INFT3106</span><h3 data-i18n="c.bus.n">Business Fundamentals for Information Systems</h3></li>
+          <li class="course course-now"><span class="course-code">INFT3107</span><h3 data-i18n="c.fis.n">Fundamentals of Information Systems</h3></li>
+          <li class="course course-now"><span class="course-code">LAN11102</span><h3 data-i18n="c.speak.n">Academic Speaking (B1–B2)</h3></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> <span data-i18n="site.name">Zhandos Makhanbetzhan</span></p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/zhandos5686">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/zhandos-makhanbetzhan-5545ab32a/">LinkedIn</a></li>
+        <li><a href="https://t.me/zhankenti">Telegram</a></li>
+        <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+      </ul>
+      <p class="footer-note" data-i18n="footer.note">Designed and built with an AI coding assistant and checked by me. Hosted on InfinityFree.</p>
+    </div>
+  </footer>
+</body>
+</html>

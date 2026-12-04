@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.activities.title">Activities and interests — Zhandos Makhanbetzhan</title>
+  <meta name="description" content="Achievements, self-study in machine learning and hobbies of Zhandos Makhanbetzhan." data-i18n-attr="content:meta.activities.desc">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZM</span>
+        <span class="brand-name" data-i18n="site.name">Zhandos Makhanbetzhan</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="true">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label" data-i18n="nav.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="education.html"><span data-i18n="nav.education">Education</span></a></li>
+          <li><a href="courses.html"><span data-i18n="nav.courses">Courses</span></a></li>
+          <li><a href="activities.html" aria-current="page"><span data-i18n="nav.activities">Activities</span></a></li>
+          <li><a href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
+          <li><a href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container page-head">
+      <h1 data-i18n="act.title">Activities and interests</h1>
+      <p class="lead" data-i18n="act.intro">What I do outside the timetable: results I am proud of, what I learn on my own and what I do for fun.</p>
+    </section>
+
+    <section class="container section" aria-labelledby="ach-title">
+      <h2 id="ach-title" data-i18n="act.achTitle">Achievements</h2>
+      <ul class="cards cards-2">
+        <li class="card reveal"><span class="card-badge" aria-hidden="true">50/50</span><h3 data-i18n="act.ach1Title">50/50 in mathematics on the ENT</h3><p data-i18n="act.ach1">Maximum score in mathematics on the Unified National Test in 2024, 127 points in total.</p></li>
+        <li class="card reveal"><span class="card-badge" aria-hidden="true">SQL</span><h3 data-i18n="act.ach2Title">Daily LeetCode practice</h3><p data-i18n="act.ach2">I solve database problems every day in SQL and pandas. This habit keeps my data skills sharp.</p>
+          <p><a class="text-link" href="https://leetcode.com/u/zhandos5686/" data-i18n="act.ach2Link">My LeetCode profile</a></p></li>
+      </ul>
+    </section>
+
+    <section class="container section" aria-labelledby="learn-title">
+      <h2 id="learn-title" data-i18n="act.learnTitle">Learning outside the classroom</h2>
+      <ul class="cards cards-3">
+        <li class="card reveal"><h3>Kaggle</h3><p data-i18n="act.learn1">Courses and practice notebooks on machine learning and data analysis.</p></li>
+        <li class="card reveal"><h3>Braincode · Tech Orda</h3><p data-i18n="act.learn2">Machine learning course at Braincode, taken through the Tech Orda programme.</p></li>
+        <li class="card reveal"><h3 data-i18n="act.learn3Title">University team project</h3><p data-i18n="act.learn3">In a team of three, we built a full-stack English learning platform for the Web Development course.</p></li>
+      </ul>
+    </section>
+
+    <section class="container section" aria-labelledby="hobby-title">
+      <h2 id="hobby-title" data-i18n="act.hobbyTitle">Hobbies</h2>
+      <ul class="cards cards-2">
+        <li class="card card-accent reveal"><h3 data-i18n="act.hobby1Title">Football</h3><p data-i18n="act.hobby1">I love watching football, especially Champions League play-off nights. I support FC Barcelona.</p></li>
+        <li class="card reveal"><h3 data-i18n="act.hobby2Title">Dota 2 (in the past)</h3><p data-i18n="act.hobby2">2,000+ hours and about 3,000 MMR. I have quit the game, but I used Dota match data in one of my ML projects.</p></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> <span data-i18n="site.name">Zhandos Makhanbetzhan</span></p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/zhandos5686">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/zhandos-makhanbetzhan-5545ab32a/">LinkedIn</a></li>
+        <li><a href="https://t.me/zhankenti">Telegram</a></li>
+        <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+      </ul>
+      <p class="footer-note" data-i18n="footer.note">Designed and built with an AI coding assistant and checked by me. Hosted on InfinityFree.</p>
+    </div>
+  </footer>
+</body>
+</html>

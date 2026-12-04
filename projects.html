@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.projects.title">Projects — Zhandos Makhanbetzhan</title>
+  <meta name="description" content="Machine learning and web development projects by Zhandos Makhanbetzhan." data-i18n-attr="content:meta.projects.desc">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZM</span>
+        <span class="brand-name" data-i18n="site.name">Zhandos Makhanbetzhan</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="true">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label" data-i18n="nav.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="index.html"><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="education.html"><span data-i18n="nav.education">Education</span></a></li>
+          <li><a href="courses.html"><span data-i18n="nav.courses">Courses</span></a></li>
+          <li><a href="activities.html"><span data-i18n="nav.activities">Activities</span></a></li>
+          <li><a href="projects.html" aria-current="page"><span data-i18n="nav.projects">Projects</span></a></li>
+          <li><a href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="container page-head">
+      <h1 data-i18n="proj.title">Projects</h1>
+      <p class="lead" data-i18n="proj.intro">A selection of my work on GitHub. Each project lists the tools used and links to its source code.</p>
+    </section>
+
+    <section class="container section">
+      <ul class="projects">
+        <li class="project reveal">
+          <p class="project-type" data-i18n="proj.p1Type">Machine learning · Study project (SIS-3)</p>
+          <h2 data-i18n="proj.p1Title">Dota Match Analyzer</h2>
+          <p data-i18n="proj.p1">Estimates a team&#x27;s chance to win a Dota 2 match before it starts and at minute five. The minute-five model was trained on about 97,000 historical matches and reaches ROC AUC 0.75 (accuracy 69%) on a held-out test set. It comes with an API, a two-language web interface and experiment tracking.</p>
+          <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:proj.tech"><li>Python</li><li>scikit-learn</li><li>FastAPI</li><li>Streamlit</li><li>MLflow</li><li>Docker</li></ul>
+          <p><a class="text-link" href="https://github.com/zhandos5686/ML_SIS3" data-i18n="proj.code">Source code on GitHub</a></p>
+        </li>
+        <li class="project reveal">
+          <p class="project-type" data-i18n="proj.p2Type">Machine learning · Practical task</p>
+          <h2 data-i18n="proj.p2Title">Batch Prediction Pipeline</h2>
+          <p data-i18n="proj.p2">A small batch ML system: every five minutes it reads new rows from an SQLite database, runs a trained Random Forest model and writes the predictions back. Scheduling works with Python or cron.</p>
+          <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:proj.tech"><li>Python</li><li>scikit-learn</li><li>SQLite</li><li>cron</li></ul>
+          <p><a class="text-link" href="https://github.com/zhandos5686/ML_practice7" data-i18n="proj.code">Source code on GitHub</a></p>
+        </li>
+        <li class="project reveal">
+          <p class="project-type" data-i18n="proj.p3Type">Web development · Team project (3 students)</p>
+          <h2 data-i18n="proj.p3Title">English Learning Platform</h2>
+          <p data-i18n="proj.p3">A full-stack learning platform with student and teacher roles: course catalogue, lessons, quizzes, written tasks reviewed by the teacher, progress tracking and booking of live lessons.</p>
+          <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:proj.tech"><li>Django REST Framework</li><li>Angular</li><li>JWT</li><li>SQLite</li></ul>
+          <p><a class="text-link" href="https://github.com/zhandos5686/Web-Project" data-i18n="proj.code">Source code on GitHub</a></p>
+        </li>
+        <li class="project reveal">
+          <p class="project-type" data-i18n="proj.p4Type">Web · Individual project (TSIS #01)</p>
+          <h2 data-i18n="proj.p4Title">This website</h2>
+          <p data-i18n="proj.p4">A personal website in three languages, built with plain HTML, CSS and JavaScript, without frameworks or trackers.</p>
+          <ul class="tags" aria-label="Technologies" data-i18n-attr="aria-label:proj.tech"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>InfinityFree</li></ul>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> <span data-i18n="site.name">Zhandos Makhanbetzhan</span></p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/zhandos5686">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/zhandos-makhanbetzhan-5545ab32a/">LinkedIn</a></li>
+        <li><a href="https://t.me/zhankenti">Telegram</a></li>
+        <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+      </ul>
+      <p class="footer-note" data-i18n="footer.note">Designed and built with an AI coding assistant and checked by me. Hosted on InfinityFree.</p>
+    </div>
+  </footer>
+</body>
+</html>

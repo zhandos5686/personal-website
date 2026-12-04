@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title data-i18n="meta.home.title">Zhandos Makhanbetzhan — Information Systems student at KBTU</title>
+  <meta name="description" content="Personal website of Zhandos Makhanbetzhan, a third-year Information Systems student at KBTU who wants to become a machine learning engineer." data-i18n-attr="content:meta.home.desc">
+  <meta name="color-scheme" content="light dark">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="i18n/kk.js" defer></script>
+  <script src="i18n/ru.js" defer></script>
+  <script src="js/i18n.js" defer></script>
+  <script src="js/nav.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="a11y.skip">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">ZM</span>
+        <span class="brand-name" data-i18n="site.name">Zhandos Makhanbetzhan</span>
+      </a>
+      <div class="lang-switch" role="group" aria-label="Choose language" data-i18n-attr="aria-label:lang.label">
+        <button type="button" data-lang="kk" lang="kk" title="Қазақша" aria-pressed="false">KK</button>
+        <button type="button" data-lang="ru" lang="ru" title="Русский" aria-pressed="false">RU</button>
+        <button type="button" data-lang="en" lang="en" title="English" aria-pressed="true">EN</button>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-icon" aria-hidden="true"></span>
+        <span class="menu-label" data-i18n="nav.menu">Menu</span>
+      </button>
+      <nav id="site-nav" class="site-nav" aria-label="Main navigation" data-i18n-attr="aria-label:nav.label">
+        <ul>
+          <li><a href="index.html" aria-current="page"><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="education.html"><span data-i18n="nav.education">Education</span></a></li>
+          <li><a href="courses.html"><span data-i18n="nav.courses">Courses</span></a></li>
+          <li><a href="activities.html"><span data-i18n="nav.activities">Activities</span></a></li>
+          <li><a href="projects.html"><span data-i18n="nav.projects">Projects</span></a></li>
+          <li><a href="contact.html"><span data-i18n="nav.contact">Contact</span></a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero container">
+      <div class="hero-text reveal">
+        <p class="eyebrow" data-i18n="home.eyebrow">Information Systems · KBTU · 3rd year</p>
+        <h1 data-i18n="home.hello">Hi, I&#x27;m Zhandos</h1>
+        <p class="lead" data-i18n="home.summary">I study Information Systems and want to become a machine learning engineer. I like working with data: every day I solve database problems in SQL and pandas, and I build ML projects from raw data to a working model.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="projects.html" data-i18n="home.ctaProjects">See my projects</a>
+          <a class="btn btn-ghost" href="contact.html" data-i18n="home.ctaContact">Get in touch</a>
+        </div>
+      </div>
+      <figure class="hero-photo reveal">
+        <img src="assets/img/zhandos.jpg" width="853" height="1280" alt="Studio portrait of Zhandos Makhanbetzhan in a black suit" data-i18n-attr="alt:home.photoAlt">
+      </figure>
+    </section>
+
+    <section class="container section" aria-labelledby="facts-title">
+      <h2 id="facts-title" class="visually-hidden" data-i18n="home.factsTitle">Quick facts</h2>
+      <ul class="facts">
+        <li class="fact reveal"><span class="fact-value">50/50</span><span class="fact-label" data-i18n="home.fact1">maximum ENT score in mathematics</span></li>
+        <li class="fact reveal"><span class="fact-value">3</span><span class="fact-label" data-i18n="home.fact2">year of study at KBTU</span></li>
+        <li class="fact reveal"><span class="fact-value">SQL · pandas</span><span class="fact-label" data-i18n="home.fact3">database problems on LeetCode every day</span></li>
+        <li class="fact reveal"><span class="fact-value">3</span><span class="fact-label" data-i18n="home.fact4">projects on GitHub: 2 in ML, 1 in web</span></li>
+      </ul>
+    </section>
+
+    <section class="container section split" aria-labelledby="about-title">
+      <h2 id="about-title" data-i18n="home.aboutTitle">About me</h2>
+      <div class="prose">
+        <p data-i18n="home.about1">I am a third-year student at the School of Information Technology and Engineering (SITE) of Kazakh-British Technical University in Almaty. I study Information Systems in the English-taught programme.</p>
+        <p data-i18n="home.about2">I finished school in Kyzylorda in 2024. Mathematics has always been my strongest subject: on the Unified National Test I scored the maximum 50 out of 50 in maths.</p>
+        <p data-i18n="home.about3">Now my main interest is data. I learn machine learning at university, on Kaggle and in the Braincode course, and I turn what I learn into small but complete projects.</p>
+      </div>
+    </section>
+
+    <section class="container section" aria-labelledby="plans-title">
+      <h2 id="plans-title" data-i18n="home.plansTitle">Plans</h2>
+      <ol class="cards cards-3 plans">
+        <li class="card reveal"><h3 data-i18n="home.plan1Title">This semester</h3><p data-i18n="home.plan1">Finish all current courses with better results than last year and go deeper into the Machine Learning course I am taking now.</p></li>
+        <li class="card reveal"><h3 data-i18n="home.plan2Title">Studies</h3><p data-i18n="home.plan2">Graduate from KBTU with solid academic results and a portfolio of practical data and ML projects.</p></li>
+        <li class="card reveal"><h3 data-i18n="home.plan3Title">Career</h3><p data-i18n="home.plan3">Become a machine learning engineer: work with real data and build, evaluate and deploy models that people actually use.</p></li>
+      </ol>
+    </section>
+
+    <section class="container section" aria-labelledby="explore-title">
+      <h2 id="explore-title" data-i18n="home.exploreTitle">Explore</h2>
+      <ul class="cards cards-4">
+        <li><a class="link-card reveal" href="education.html"><span class="link-card-title" data-i18n="nav.education">Education</span><span data-i18n="home.go.education">KBTU and my school in Kyzylorda</span></a></li>
+        <li><a class="link-card reveal" href="courses.html"><span class="link-card-title" data-i18n="nav.courses">Courses</span><span data-i18n="home.go.courses">Subjects I have completed, by semester</span></a></li>
+        <li><a class="link-card reveal" href="activities.html"><span class="link-card-title" data-i18n="nav.activities">Activities</span><span data-i18n="home.go.activities">Achievements, self-study and hobbies</span></a></li>
+        <li><a class="link-card reveal" href="projects.html"><span class="link-card-title" data-i18n="nav.projects">Projects</span><span data-i18n="home.go.projects">ML and web projects on GitHub</span></a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span data-year>2026</span> <span data-i18n="site.name">Zhandos Makhanbetzhan</span></p>
+      <ul class="footer-links">
+        <li><a href="https://github.com/zhandos5686">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/zhandos-makhanbetzhan-5545ab32a/">LinkedIn</a></li>
+        <li><a href="https://t.me/zhankenti">Telegram</a></li>
+        <li><a href="contact.html#privacy" data-i18n="footer.privacy">Privacy</a></li>
+      </ul>
+      <p class="footer-note" data-i18n="footer.note">Designed and built with an AI coding assistant and checked by me. Hosted on InfinityFree.</p>
+    </div>
+  </footer>
+</body>
+</html>
