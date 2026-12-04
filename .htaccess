@@ -20,4 +20,4 @@ Options -Indexes
 </IfModule>
 
 # Do not serve project documentation and repository files
-RedirectMatch 404 /(\.git|docs|tests|README\.md|AGENTS\.md|LICENSES?\.md)(/|$)
+RedirectMatch 404 /(\.git|docs|tests|tools|README\.md|AGENTS\.md|LICENSES?\.md)(/|$)

@@ -27,9 +27,16 @@ Open http://localhost:8000. Opening `index.html` directly from disk also works.
 
 ## Deploy (InfinityFree)
 1. Create a free account and a free subdomain (e.g. `zhandos-makhanbetzhan.freedev.app`).
-2. Upload everything **except** `docs/`, `tests/`, `.git/`, `README.md`, `AGENTS.md` into `htdocs/` with the File Manager or FTP.
+2. Upload everything **except** `docs/`, `tests/`, `tools/`, `.git/`, `README.md`, `AGENTS.md` into `htdocs/` with the File Manager or FTP.
 3. Enable the free SSL certificate and open the `https://` address.
 4. Check every page in all three languages, on desktop and on a phone.
+
+## Tests and report
+```
+py tests/check.py
+py tools/build_report.py <student-id> ../submission
+```
+The first command runs 14 static checks. The second builds `01_Report.pdf` from `docs/` (needs Google Chrome). The student ID is passed only on the command line and is never stored in the repository.
 
 ## Licence
 Code: MIT (see `LICENSE`). Texts and photo: © Zhandos Makhanbetzhan, all rights reserved.
