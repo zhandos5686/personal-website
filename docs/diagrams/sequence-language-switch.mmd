@@ -1,0 +1,32 @@
+sequenceDiagram
+    autonumber
+    actor V as Visitor
+    participant P as Page (HTML)
+    participant I as i18n.js
+    participant S as localStorage
+    participant F as Server (InfinityFree)
+
+    V->>F: GET /education.html
+    F-->>P: HTML (English text) + i18n/kk.js + i18n/ru.js (script defer)
+    P->>I: deferred scripts run → init()
+    I->>I: Read English texts from [data-i18n] → dict.en
+    I->>S: getItem("lang")
+    S-->>I: "ru" (or null)
+    I->>I: lang = ?lang param ‖ stored ‖ browser language ‖ "en"
+    I->>P: Fill every [data-i18n] with textContent from dict.ru
+    I->>P: Set <html lang="ru">, <title>, meta description
+    I->>P: Mark RU button aria-pressed="true", add ?lang=ru to internal links
+
+    V->>P: Clicks "KK"
+    P->>I: setLang("kk")
+    I->>S: setItem("lang", "kk")
+    loop every [data-i18n] element
+        alt key exists in dict.kk
+            I->>P: Replace text
+        else key missing
+            I->>P: Use English text, console.warn(missing key)
+        end
+    end
+    I->>P: Set <html lang="kk">, update links and address bar (?lang=kk)
+    I-->>P: dispatch "langchange" (form re-translates its messages)
+    Note over V,P: No new request; the visitor stays on the same page (FR-03)

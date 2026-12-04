@@ -1,0 +1,29 @@
+@startuml use-case
+left to right direction
+skinparam actorStyle awesome
+
+actor "Visitor\n(recruiter, teacher,\nstudent, family)" as V
+actor "Site owner\n(student)" as O
+actor "E-mail client" as M <<system>>
+
+rectangle "Personal website" {
+  usecase "View introduction\n& plans (US-01)" as UC1
+  usecase "Read education\n& courses (US-03)" as UC2
+  usecase "Browse projects\n& activities (US-04)" as UC3
+  usecase "Switch language\nKK / RU / EN (US-02)" as UC4
+  usecase "Send contact message\n(US-05)" as UC5
+  usecase "Validate form input" as UC6
+  usecase "Return from 404\n(US-08)" as UC7
+  usecase "Update content\n(edit JSON + deploy)" as UC8
+}
+
+V --> UC1
+V --> UC2
+V --> UC3
+V --> UC4
+V --> UC5
+V --> UC7
+UC5 ..> UC6 : <<include>>
+UC5 --> M
+O --> UC8
+@enduml

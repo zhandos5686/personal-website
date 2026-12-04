@@ -1,0 +1,38 @@
+flowchart LR
+    subgraph Browser["Visitor's browser"]
+        subgraph Pages["HTML pages"]
+            H[index.html<br/>Home + plans]
+            E[education.html]
+            C[courses.html]
+            A[activities.html]
+            PR[projects.html]
+            CT[contact.html]
+            NF[404.html]
+        end
+        subgraph Scripts["JavaScript modules"]
+            I18N[i18n.js<br/>loadDictionary · setLang · applyTexts]
+            NAV[nav.js<br/>mobile menu · active link]
+            FORM[contact-form.js<br/>validate · buildMailto]
+        end
+        CSS[styles.css<br/>tokens · layout · components]
+        LS[(localStorage<br/>key: lang)]
+    end
+
+    subgraph Host["InfinityFree (HTTPS)"]
+        DICT[(i18n/kk.js<br/>i18n/ru.js)]
+        IMG[(assets/img/*.jpg)]
+        HT[.htaccess<br/>HTTPS redirect · 404]
+    end
+
+    MAIL[[Visitor's e-mail client]]
+
+    Pages --> CSS
+    Pages --> I18N
+    Pages --> NAV
+    CT --> FORM
+    DICT -- script defer --> I18N
+    I18N <--> LS
+    FORM -- uses messages --> I18N
+    FORM -- mailto: --> MAIL
+    Pages --> IMG
+    HT -. serves .-> Pages
