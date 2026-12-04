@@ -49,7 +49,7 @@ Status: ✅ ready · ✏️ drafting · ⏳ missing. Every text item exists in *
 | GitHub / LinkedIn profiles | Public | Professional links; checked that they expose nothing private |
 | Exact daily schedule, current location | **Omitted** | Safety risk |
 
-> Note on the subdomain: if the subdomain uses the student ID (e.g. `ID.freedev.app`), the ID becomes public. Decision: a name-based subdomain (e.g. `zhandos-makhanbetzhan.freedev.app`) is used, so the student ID stays private.
+> Note on the subdomain: if the subdomain uses the student ID (e.g. `ID.freedev.app`), the ID becomes public. Decision: the name-based subdomain `zhandos-makhanbetzhan.freepage.cc` is used, so the student ID stays private.
 
 ## 3. Privacy and ethical risk assessment
 

@@ -2,7 +2,7 @@
 
 ## 1. Deployment steps
 
-1. Created a free InfinityFree account and the free subdomain **[TODO: e.g. zhandos-makhanbetzhan.freedev.app]**. No domain or hosting was bought.
+1. Created a free InfinityFree account and the free subdomain **zhandos-makhanbetzhan.freepage.cc**. No domain or hosting was bought.
 2. Activated the free SSL certificate in the control panel. **[TODO: date when the certificate became active]**
 3. Uploaded the release to `htdocs/` with **[TODO: File Manager / FileZilla FTP]**. Uploaded:
    - all `*.html` pages;
@@ -16,7 +16,7 @@
 
 | Item | Value |
 |------|-------|
-| Public URL | [TODO: https://….freedev.app] |
+| Public URL | https://zhandos-makhanbetzhan.freepage.cc |
 | Final commit | [TODO: `git rev-parse --short HEAD`] |
 | Release tag | `v1.0` [TODO: `git tag -a v1.0 -m "TSIS 1 submission"`] |
 | Launch date | [TODO: 2026-12-0X] |

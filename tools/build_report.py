@@ -134,7 +134,7 @@ a { color: #004d98; }
 <tr><td>Student</td><td><strong>Makhanbetzhan Zhandos</strong></td></tr>
 <tr><td>Student ID</td><td>%(sid)s</td></tr>
 <tr><td>School / programme</td><td>SITE, Information Systems, 3rd year</td></tr>
-<tr><td>Public URL</td><td><mark>[TODO: https://….freedev.app]</mark></td></tr>
+<tr><td>Public URL</td><td>https://zhandos-makhanbetzhan.freepage.cc</td></tr>
 <tr><td>Repository</td><td>https://github.com/zhandos5686/personal-website</td></tr>
 <tr><td>Vibe-coding tool</td><td>Claude Code (desktop app), model Claude Opus 5.5</td></tr>
 <tr><td>Date</td><td>%(date)s</td></tr>
