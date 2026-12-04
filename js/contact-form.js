@@ -34,7 +34,9 @@
     },
     message: function (v) {
       if (!v) return 'form.err.messageRequired';
-      if (v.length < 10 || v.length > 2000) return 'form.err.messageLength';
+      // 1000 chars keeps the mailto: link short enough for common e-mail clients
+      // (Cyrillic text grows about 6x when URL-encoded).
+      if (v.length < 10 || v.length > 1000) return 'form.err.messageLength';
       return null;
     }
   };

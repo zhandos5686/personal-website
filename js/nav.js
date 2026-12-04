@@ -4,9 +4,6 @@
 (function () {
   'use strict';
 
-  // Lets CSS know that JavaScript works (the mobile menu is collapsed only then).
-  document.documentElement.classList.add('js');
-
   // ----- Mobile menu -----
   var toggle = document.querySelector('.menu-toggle');
   var nav = document.getElementById('site-nav');

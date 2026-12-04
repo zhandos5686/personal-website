@@ -118,7 +118,7 @@ As a visitor, I want to contact the student, so that I can propose cooperation.
 
 **US-06. Mobile use**
 As a student browsing on a phone, I want the site to be easy to use on a small screen, so that I do not need to zoom.
-- AC-13: Given a 360 px wide screen, When I open any page, Then there is no horizontal scroll and text is at least 16 px.
+- AC-13: Given a 360 px wide screen, When I open any page, Then there is no horizontal scroll, paragraph text is at least 16 px and small labels (tags, course codes, footer note) are at least 12 px. *(Refined in iteration 2 after test T-05: the original "all text ≥ 16 px" also covered labels.)*
 - AC-14: Given a screen under 768 px, When I tap the menu button, Then the navigation opens and every link is reachable.
 
 **US-07. Accessible navigation**

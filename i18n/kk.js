@@ -178,7 +178,7 @@ window.I18N.kk = {
   "form.err.emailRequired": "Электрондық пошта мекенжайын енгізіңіз.",
   "form.err.emailInvalid": "Бұл электрондық пошта мекенжайына ұқсамайды, мысалы: name@example.com.",
   "form.err.messageRequired": "Хабарлама жазыңыз.",
-  "form.err.messageLength": "Хабарлама 10-нан 2000 таңбаға дейін болуы керек.",
+  "form.err.messageLength": "Хабарлама 10-нан 1000 таңбаға дейін болуы керек.",
   "form.status.fix": "Белгіленген өрістерді түзетіңіз.",
   "form.status.opening": "Қазір пошта қолданбаңыз ашылуы керек. Ештеңе болмаса, маған Telegram-да жазыңыз.",
   "form.status.noEmail": "Электрондық пошта арқылы байланыс әзірге қолжетімсіз. Telegram немесе LinkedIn арқылы жазыңыз.",

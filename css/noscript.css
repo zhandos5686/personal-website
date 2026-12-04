@@ -1,0 +1,4 @@
+/* Loaded only when JavaScript is off (<noscript>): the menu cannot be toggled,
+   so the navigation is always shown and the menu button is hidden. */
+.menu-toggle { display: none !important; }
+.site-nav { display: block !important; }

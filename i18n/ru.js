@@ -178,7 +178,7 @@ window.I18N.ru = {
   "form.err.emailRequired": "Введите адрес электронной почты.",
   "form.err.emailInvalid": "Это не похоже на адрес почты, например: name@example.com.",
   "form.err.messageRequired": "Напишите сообщение.",
-  "form.err.messageLength": "Сообщение должно содержать от 10 до 2000 символов.",
+  "form.err.messageLength": "Сообщение должно содержать от 10 до 1000 символов.",
   "form.status.fix": "Исправьте отмеченные поля.",
   "form.status.opening": "Сейчас должно открыться почтовое приложение. Если ничего не произошло, напишите мне в Telegram.",
   "form.status.noEmail": "Связь по почте пока недоступна. Напишите мне в Telegram или LinkedIn.",

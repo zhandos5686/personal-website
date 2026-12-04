@@ -122,6 +122,7 @@ main > :last-child { padding-bottom: var(--space); }
 /* ---------- 4. Header & navigation ---------- */
 .site-header {
   position: sticky; top: 0; z-index: 50;
+  background: var(--bg); /* fallback for browsers without color-mix() */
   background: color-mix(in srgb, var(--bg) 88%, transparent);
   -webkit-backdrop-filter: saturate(1.4) blur(10px);
   backdrop-filter: saturate(1.4) blur(10px);
@@ -152,7 +153,7 @@ main > :last-child { padding-bottom: var(--space); }
 
 .lang-switch {
   display: inline-flex; border: 1px solid var(--border); border-radius: 999px; padding: 3px;
-  background: var(--surface); order: 3;
+  background: var(--surface);
 }
 .lang-switch button {
   font: inherit; font-size: .8rem; font-weight: 600; letter-spacing: .04em;
@@ -311,7 +312,7 @@ main > :last-child { padding-bottom: var(--space); }
   background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 16px 18px;
 }
 .course h3 { font-size: 1rem; margin-bottom: 4px; }
-.course p { margin: 0; color: var(--muted); font-size: .93rem; }
+.course p { margin: 0; color: var(--muted); }
 .course-code { font-family: var(--mono); font-size: .75rem; color: var(--accent-2); }
 .course-now { border-style: dashed; }
 
@@ -377,15 +378,20 @@ main > :last-child { padding-bottom: var(--space); }
 .js-reveal .reveal { opacity: 0; transform: translateY(14px); transition: opacity .5s ease, transform .5s ease; }
 .js-reveal .reveal.is-visible { opacity: 1; transform: none; }
 
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { transition: none !important; }
+  .btn:hover, .link-card:hover { transform: none; }
+}
+
 /* ---------- 8. Responsive: mobile navigation ---------- */
 @media (max-width: 767px) {
   .brand-name { font-size: .95rem; }
   .lang-switch { order: 2; }
-  .js .menu-toggle { display: inline-flex; order: 3; }
+  .menu-toggle { display: inline-flex; order: 3; }
   .menu-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .site-nav { order: 4; flex-basis: 100%; }
-  .js .site-nav { display: none; padding-bottom: 12px; }
-  .js .site-nav.is-open { display: block; }
+  .site-nav { display: none; padding-bottom: 12px; }
+  .site-nav.is-open { display: block; }
   .site-nav ul { flex-direction: column; }
   .site-nav a { padding: 12px; font-size: 1.05rem; }
 }

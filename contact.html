@@ -8,6 +8,7 @@
   <meta name="color-scheme" content="light dark">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="css/styles.css">
+  <noscript><link rel="stylesheet" href="css/noscript.css"></noscript>
   <script src="i18n/kk.js" defer></script>
   <script src="i18n/ru.js" defer></script>
   <script src="js/i18n.js" defer></script>
@@ -76,7 +77,7 @@
           </div>
           <div class="field">
             <label for="cf-message" data-i18n="form.message">Message</label>
-            <textarea id="cf-message" name="message" rows="6" maxlength="2000" required aria-describedby="cf-message-error"></textarea>
+            <textarea id="cf-message" name="message" rows="6" maxlength="1000" required aria-describedby="cf-message-error"></textarea>
             <p class="field-error" id="cf-message-error"></p>
           </div>
           <button class="btn btn-primary" type="submit" data-i18n="form.send">Open in my e-mail app</button>
@@ -85,7 +86,7 @@
         </form>
         <div hidden>
           <span data-i18n="form.err.nameRequired">Please enter your name.</span><span data-i18n="form.err.nameLength">The name must be 2 to 80 characters long.</span><span data-i18n="form.err.emailRequired">Please enter your e-mail address.</span>
-          <span data-i18n="form.err.emailInvalid">This does not look like an e-mail address, for example name@example.com.</span><span data-i18n="form.err.messageRequired">Please write a message.</span><span data-i18n="form.err.messageLength">The message must be 10 to 2,000 characters long.</span>
+          <span data-i18n="form.err.emailInvalid">This does not look like an e-mail address, for example name@example.com.</span><span data-i18n="form.err.messageRequired">Please write a message.</span><span data-i18n="form.err.messageLength">The message must be 10 to 1,000 characters long.</span>
           <span data-i18n="form.status.fix">Please correct the highlighted fields.</span><span data-i18n="form.status.opening">Your e-mail app should open now. If nothing happens, write to me on Telegram.</span><span data-i18n="form.status.noEmail">E-mail contact is not available yet. Please write to me on Telegram or LinkedIn.</span><span data-i18n="form.subject">Message from your website</span>
         </div>
       </section>

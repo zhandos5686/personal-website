@@ -5,3 +5,4 @@ Thumbs.db
 # never commit hosting credentials
 .env
 ftp-credentials*
+.claude/
