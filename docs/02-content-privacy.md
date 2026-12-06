@@ -7,10 +7,10 @@ Status: ✅ ready · ✏️ drafting · ⏳ missing. Every text item exists in *
 | ID | Page | Item | Source / owner | kk | ru | en |
 |----|------|------|----------------|----|----|----|
 | C-01 | Home | Name, major, one-line summary | Author | ✏️ | ✏️ | ✅ |
-| C-02 | Home | Profile photo (studio portrait, `assets/img/zhandos.jpg`) | Author's own photo; photographer: [TODO: confirm the author may publish it] | — | — | — |
+| C-02 | Home | Profile photo (studio portrait, `assets/img/zhandos.jpg`) | Author's own studio portrait, supplied by the author for publication on this site | — | — | — |
 | C-03 | Home | Future study and career plans | Author | ✏️ | ✏️ | ✅ |
 | C-04 | Education | KBTU, SITE, Information Systems, 3rd year, English-taught | Author | ✏️ | ✏️ | ✅ |
-| C-05 | Education | School-Lyceum No. 15 named after Duisenov, Kyzylorda, graduated 2024 | Author ([TODO: verify official school name]) | ✏️ | ✏️ | ✅ |
+| C-05 | Education | School-Lyceum No. 15 named after Duisenov, Kyzylorda, graduated 2024 | Author (name as given by the author) | ✏️ | ✏️ | ✅ |
 | C-06 | Courses | 23 completed subjects (4 semesters) + 6 in progress; names from the official transcript, short descriptions written by the author | Author / KBTU transcript (grades removed) | ✏️ | ✏️ | ✅ |
 | C-07 | Activities | Hobbies: football (FC Barcelona, UCL play-offs), Dota 2 (quit) | Author | ✏️ | ✏️ | ✅ |
 | C-08 | Activities | Achievements: ENT 2024 maths 50/50 (127 total); daily LeetCode practice (SQL, pandas) | Author; no certificate images | ✏️ | ✏️ | ✅ |
@@ -37,7 +37,7 @@ Status: ✅ ready · ✏️ drafting · ⏳ missing. Every text item exists in *
 | Student ID number | **Omitted** | Private identifier (may appear only in the subdomain if the author chooses; see note) |
 | Date of birth, IIN, passport data | **Omitted** | Private identifiers |
 | Home address, phone number | **Omitted** | Forbidden by the brief; risk of stalking/spam |
-| Personal e-mail | **Private** | Not shown on the page; the contact form uses a separate public e-mail [TODO] |
+| Personal e-mail | **Private** | Not shown on the page; a separate public e-mail is not set up yet, so the contact form refers visitors to Telegram and LinkedIn |
 | Date of birth (on transcript) | **Omitted** | Private identifier |
 | GPA goals ("above 3.0") | **Omitted** | GPA is a grade; plans are described without numbers |
 | ENT score (maths 50/50, total 127) | Public | School-leaving test result chosen by the author as an achievement; not a university grade |

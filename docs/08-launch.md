@@ -30,7 +30,7 @@
 | 2 | Home page in Kazakh, phone size 375×812 (Chrome DevTools device emulation, not a real phone) | `screenshots/2-home-mobile-kk.png` |
 | 3 | Courses page in Russian, phone size 375×812 (device emulation) | `screenshots/3-courses-mobile-ru.png` |
 | 4 | Contact form after submitting an empty name, an invalid e-mail and an empty message | `screenshots/4-contact-errors-en.png` |
-| 5 | Lighthouse report (mobile) | [TODO: run Chrome DevTools → Lighthouse → Mobile on the live URL and save the screenshot] |
+| 5 | Lighthouse report (mobile) | Not run before submission (see T-17) |
 | 6 | Custom 404 page on the live site, Russian (`/no-such-page`) | `screenshots/6-404-live-ru.png` |
 | 7 | Home page in Kazakh in Microsoft Edge (T-16) | `screenshots/7-edge-home-kk.png` |
 | 8 | Header in emulated Windows high-contrast mode: the selected language has a border and underline (R2-5) | `screenshots/8-forced-colors-header.png` |

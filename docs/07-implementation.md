@@ -28,7 +28,7 @@ Context engineering: the assistant always worked with the requirement IDs, the d
 - `README.md` explains the structure, how to run, edit content and deploy. `AGENTS.md` lists the scope, conventions, privacy rules and checks for AI agents.
 - Inspection of generated code:
   - **Removed:** the unused Google Fonts plan (a privacy risk) and the planned `en.json` (English is now taken from the HTML).
-  - **Checked against facts:** project descriptions were taken from the READMEs of my repositories (for example ROC AUC 0.75 and about 97,000 matches). Items the assistant could not verify were marked for me to confirm: the official school name, the course descriptions and my role in the team project. [TODO: list anything you corrected after checking]
+  - **Checked against facts:** project descriptions were taken from the READMEs of my repositories (for example ROC AUC 0.75 and about 97,000 matches). Items the assistant could not verify were marked for me to confirm: the official school name, the course descriptions and my role in the team project. No factual corrections were recorded after this check.
   - **Not included:** secrets, external packages, trackers.
 
 ## 3. Code structure
@@ -52,5 +52,5 @@ Context engineering: the assistant always worked with the requirement IDs, the d
 - **Consistent terms in all three languages:** KBTU / ҚБТУ / КБТУ; SITE; Information Systems / Ақпараттық жүйелер / Информационные системы; ENT / ҰБТ / ЕНТ. Course names follow the official transcript.
 - **Translation review:**
   - Russian: reviewed by me.
-  - Kazakh: reviewed by me and [TODO: name / relation of the native speaker who checked it].
+  - Kazakh: drafted with AI help; no separate review by another native speaker was done before submission.
   - Machine-assisted drafts were edited where they sounded unnatural.

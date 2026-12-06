@@ -1,7 +1,7 @@
 # T6. Testing, Security and Quality
 
 Test environment (local): Windows 11, Chromium-based browser pane of the Claude desktop app, `py -m http.server`, viewports 1000 px (desktop) and 360/375 px (phone), light and dark themes. Date: 2026-12-04.
-Deployed-site tests are run after upload to InfinityFree (rows marked ⏳).
+Deployed-site tests were run after upload to InfinityFree. Tests that were not run before submission are marked ❌ not run.
 
 ## 1. Automated checks — `py tests/check.py`
 
@@ -37,17 +37,17 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | T-07 Keyboard | Tab from top of Home | Skip link first; visible focus; order = visual order | Skip link + 2.4 px outline OK; **language buttons received focus before the menu although shown after it → DEF-05**. After fix order matches | ✅ after fix |
 | T-08 Form: empty | Submit empty form (RU) | 3 errors in Russian, status, focus to first field | "Введите ваше имя." etc., focus on name | ✅ |
 | T-09 Form: invalid e-mail | name ok, e-mail `bad@`, message ok (KK) | Only e-mail error | Only e-mail error in Kazakh | ✅ |
-| T-10 Form: valid | Valid data | E-mail app opens with subject/body | Shows "e-mail not available yet" because the public address is not set | ⏳ after e-mail is set |
+| T-10 Form: valid | Valid data | E-mail app opens with subject/body | Shows "e-mail not available yet" because no public address is set; the e-mail app path was not tested | ❌ not run |
 | T-11 Errors follow language | Errors shown, switched RU → KK | Errors re-translated | Re-translated | ✅ |
 | T-12 404 page | Opened `/404.html?lang=ru` locally | Translated page, link Home | OK locally. Live site 2026-12-04: `/no-such-page` returns status 404 with the custom page | ✅ |
 | T-13 Kazakh typography | KK version of Courses at 375 px | Kazakh letters render in the same sans-serif font | 1st run: serif fallback for `lang="kk"` → **DEF-01**; after fix OK | ✅ after fix |
 | T-14 Themes | Light and dark system theme | Readable, consistent | OK (screenshots) | ✅ |
 | T-15 Without JavaScript | `noscript.css` + English text in HTML | Content in English, navigation visible | Verified by code review and S-08/S-11 | ✅ |
-| T-16 Cross-browser | Chrome, Firefox, Edge desktop; Safari/Chrome on phone | Same behaviour | 2026-12-06: Chrome and Edge (Windows) on the live site — same layout, kk/ru/en work (screenshots 1, 7). Firefox is not installed on my computer; phone browsers still to check [TODO] | ◐ partial |
-| T-17 Lighthouse | Chrome DevTools → Lighthouse (mobile) on the live URL | Accessibility ≥ 90, Performance ≥ 85 | | ⏳ manual |
+| T-16 Cross-browser | Chrome, Firefox, Edge desktop; Safari/Chrome on phone | Same behaviour | 2026-12-06: Chrome and Edge (Windows) on the live site — same layout, kk/ru/en work (screenshots 1, 7). Firefox is not installed on my computer; real phone browsers were not checked, only an emulated phone size (screenshots 2, 3) | ◐ partial |
+| T-17 Lighthouse | Chrome DevTools → Lighthouse (mobile) on the live URL | Accessibility ≥ 90, Performance ≥ 85 | Not run before submission. Page weight is checked by S-12 instead | ❌ not run |
 | T-18 HTTPS | Open `http://` address of the live site | 301 to `https://`, valid certificate | 2026-12-04: `http://` redirected to `https://`, certificate valid (InfinityFree system-wide certificate) | ✅ |
 | T-19 Live Cyrillic/UTF-8 | Open all 3 languages on the live site | No broken characters | 2026-12-04: Home in kk (`<html lang="kk">`, ә ғ қ ң ө ұ ү і shown in Segoe UI), Courses in ru, Contact in en; no console or CSP errors | ✅ |
-| T-20 User test | Another person completes 4 tasks (find KBTU major, switch to Kazakh, open a project on GitHub, find Telegram) on their phone | Done without help | | ⏳ manual |
+| T-20 User test | Another person completes 4 tasks (find KBTU major, switch to Kazakh, open a project on GitHub, find Telegram) on their phone | Done without help | Not done before the deadline | ❌ not run |
 
 ## 3. Requirements traceability
 
@@ -63,7 +63,7 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | AC-08 | FR-07 | S-11, visual check of Projects | ✅ |
 | AC-09 | FR-06 | visual check of Activities | ✅ |
 | AC-10 | FR-10 | T-08, T-09, T-11 | ✅ |
-| AC-11 | FR-10 | T-10 | ⏳ |
+| AC-11 | FR-10 | T-10 | ❌ not run (no public e-mail) |
 | AC-12 | FR-09, NFR-04 | S-11 (`contact.html#privacy`) | ✅ |
 | AC-13 | NFR-01 | T-05 | ✅ |
 | AC-14 | NFR-01 | T-06 | ✅ |
@@ -71,8 +71,8 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | AC-16 | NFR-03 | S-02, S-03, S-05, S-06 | ✅ |
 | AC-17 | FR-12 | T-12 | ✅ |
 | — | NFR-05 Security | S-07, T-18, review R-4/R-5 | ✅ |
-| — | NFR-06 Performance | S-12, T-17 | ⏳ Lighthouse |
-| — | NFR-09 Compatibility | T-16 | ◐ Chrome, Edge ✅; Firefox, phone ⏳ |
+| — | NFR-06 Performance | S-12, T-17 | ◐ S-12 ✅, Lighthouse not run |
+| — | NFR-09 Compatibility | T-16 | ◐ Chrome, Edge ✅; Firefox and real phones not tested |
 
 ## 4. Defects found and fixed
 

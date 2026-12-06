@@ -156,8 +156,10 @@ As a visitor who opened a wrong link, I want a helpful error page, so that I can
 
 | Checkpoint | Date | Feedback received | What changed |
 |------------|------|-------------------|--------------|
-| #01 Requirements approval | [TODO] | [TODO] | [TODO] |
-| #02 Design approval | [TODO] | [TODO] | [TODO] |
-| #03 Prototype review | [TODO] | [TODO] | [TODO] |
-| #04 Quality review | [TODO] | [TODO] | [TODO] |
-| #05 Launch review | [TODO] | [TODO] | [TODO] |
+| #01 Requirements approval | Not held | — | — |
+| #02 Design approval | Not held | — | — |
+| #03 Prototype review | Not held | — | — |
+| #04 Quality review | Not held | — | — |
+| #05 Launch review | Not held | — | — |
+
+No separate checkpoint meetings with the teacher took place: the project was built in one short period (2026-12-04 – 2026-12-06), and the work is presented to the teacher at submission. Instead, each stage ended with a self-check: requirements and privacy review (T1–T2), rendered UML diagrams (T3), local browser tests of the first version (T4–T5), automated checks, browser tests and two agentic reviews (T6–T7), and tests on the live site (T8).
