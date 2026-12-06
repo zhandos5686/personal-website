@@ -1,6 +1,6 @@
 # T7. AI workflow log (working notes)
 
-Tool: Claude Code (desktop app), model Claude Opus 5.5. The **exact prompts and complete responses** are in `03_AI_Evidence.pdf` (14 exchanges, taken from the session log). This file is only an index; the numbers in the first column are the exchange numbers in that PDF.
+Tool: Claude Code (desktop app), model Claude Opus 5.5. The **exact prompts and complete responses** are in `03_AI_Evidence.pdf` (all exchanges, taken from the session log). This file is only an index; the numbers in the first column are the exchange numbers in that PDF.
 
 | # | Date | Phase | Prompt (summary) | Output used | Problems found / my changes | Verified by |
 |---|------|-------|------------------|-------------|-----------------------------|-------------|
@@ -13,6 +13,7 @@ Tool: Claude Code (desktop app), model Claude Opus 5.5. The **exact prompts and 
 | 7 | 2026-12-04 | Documentation | "Да, начинай" | `07-implementation.md`, `08-launch.md`, reflection draft, `tools/build_report.py` | Mermaid syntax error found and fixed; reflection shortened to the word limit | Diagrams checked as rendered SVG in the PDF |
 | 8 | 2026-12-04 | Version control | Push to GitHub without AI as contributor | 7 commits pushed, author only the student | — | GitHub API: one contributor |
 | 13 | 2026-12-04 | Deployment & live testing | "сам сделай" (upload the site) | Upload through File Manager, live tests T-12/T-18/T-19, tag `v1.0` | Sign-in done by the student, not the AI | HTTPS redirect, headers, 404, three languages on the live site |
+| 15 | 2026-12-04 | Agentic code review (round 2, my own prompt) | "Проверь код сайта на безопасность и доступность" | 5 findings, checked on the live site | 4 accepted, 1 corrected (R2-2: host cookie cannot be removed, so the privacy text was corrected) | Live site rechecked after redeploy (exchange 17) |
 
 Defects found by the AI during its own check (exchange 3):
 - With `lang="kk"`, Chromium on Windows mapped `system-ui` to a serif font → named fonts moved before `system-ui`.

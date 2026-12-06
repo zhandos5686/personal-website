@@ -17,9 +17,9 @@
 | Item | Value |
 |------|-------|
 | Public URL | https://zhandos-makhanbetzhan.freepage.cc |
-| Final commit (deployed site files) | `b2d1f72` |
-| Release tag | `v1.0` |
-| Launch date | 2026-12-04 |
+| Final commit (deployed site files) | `5c77e76` (redeployed 2026-12-06 after review round 2; first launch: `b2d1f72`) |
+| Release tags | `v1.0` (first launch, 2026-12-04), `v1.1` (review round 2 fixes, 2026-12-06) |
+| Launch date | 2026-12-04; update 2026-12-06 |
 | Repository | https://github.com/zhandos5686/personal-website |
 
 ## 3. Launch evidence (screenshots)
@@ -40,3 +40,8 @@
 - **Daily hit limits and ads.** The free plan has limits on daily hits and processes. Ads may appear on the host's own error pages, but not on my pages.
 - **Response headers.** `mod_headers` may be disabled. The security headers in `.htaccess` would then be ignored. Checked on 2026-12-04: all five headers (CSP, X-Content-Type-Options, Referrer-Policy, X-Frame-Options, Permissions-Policy) are sent by the live site.
 - **SSL.** Custom certificates are not available for free subdomains; the host's shared certificate is used.
+- **Host cookie.** InfinityFree's anti-bot check sets a `__test` cookie for every visitor. It is disclosed in the privacy text (review R2-2).
+
+## 5. Update 2026-12-06
+
+After review round 2 (`06-agentic-review.md`) the 11 changed files (7 pages, `.htaccess`, `css/styles.css`, `i18n/kk.js`, `i18n/ru.js`) were uploaded again through the File Manager ("Upload & Extract", existing files overwritten). Checked on the live site: `Strict-Transport-Security` header sent, new privacy text in kk/ru/en, full language names on the switcher buttons, custom 404 still works.
