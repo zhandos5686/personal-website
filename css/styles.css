@@ -159,6 +159,7 @@ main > :last-child { padding-bottom: var(--space); }
   font: inherit; font-size: .8rem; font-weight: 600; letter-spacing: .04em;
   border: 0; background: transparent; color: var(--muted);
   padding: 6px 10px; min-width: 40px; min-height: 32px; border-radius: 999px; cursor: pointer;
+  position: relative; /* keeps the hidden full language name inside the button */
 }
 .lang-switch button:hover { color: var(--text); }
 .lang-switch button[aria-pressed="true"] { background: var(--text); color: var(--bg); }
@@ -396,5 +397,12 @@ main > :last-child { padding-bottom: var(--space); }
   .site-nav a { padding: 12px; font-size: 1.05rem; }
 }
 @media (max-width: 380px) {
-  .brand-name { display: none; }
+  /* Hidden visually but still read by screen readers, so the logo link keeps its name (review R2-1). */
+  .brand-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
+/* ---------- 9. Windows high-contrast mode ---------- */
+/* Background colours are replaced in this mode, so the selected language also gets a border (review R2-5). */
+@media (forced-colors: active) {
+  .lang-switch button[aria-pressed="true"] { border: 2px solid CanvasText; text-decoration: underline; }
 }

@@ -96,4 +96,4 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | Graceful failure | No JS → full English site (T-15); missing translation → English + console warning; storage blocked → language still works for the session; custom 404 |
 | Clickjacking / sniffing | `X-Frame-Options: DENY`, `frame-ancestors 'none'`, `X-Content-Type-Options: nosniff` (if the host enables `mod_headers`) |
 | Backup | Source in Git (local + GitHub remote) and a release archive (T8) |
-| Privacy | S-14; no cookies or analytics; documents and student ID never uploaded (`docs/` is not deployed) |
+| Privacy | S-14; no analytics; the site sets no cookies (the host's `__test` anti-bot cookie is disclosed in the privacy text, R2-2); documents and student ID never uploaded (`docs/` is not deployed) |

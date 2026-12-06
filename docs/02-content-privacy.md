@@ -70,4 +70,4 @@ Status: ✅ ready · ✏️ drafting · ⏳ missing. Every text item exists in *
 - Professional links: GitHub (zhandos5686), LinkedIn, Telegram username @zhankenti (not the phone number), LeetCode profile.
 
 ### Privacy statement (draft, EN)
-> This website does not use cookies or analytics and does not store any data about visitors. The contact form only opens your own e-mail application; nothing is sent to or saved on this server. Your language choice is remembered only in your browser.
+> This website does not use analytics or trackers and does not store any data about visitors. The free hosting (InfinityFree) sets one technical cookie (`__test`) to protect the site from bots; the website itself does not use cookies. The contact form only opens your own e-mail application; nothing is sent to or saved on this server. Your language choice is remembered only in your browser.

@@ -19,3 +19,21 @@
 | R-7 | `i18n.js` writes absolute URLs (with host) into internal links. | Maintainability | ❌ Not changed (informational) | This only happens in the browser at runtime, and the HTML files keep relative links. Works on `file://`, localhost and the live domain (checked T-01, T-03). |
 
 **Summary:** 3 accepted, 2 corrected, 2 rejected/not changed. All changes are in the commit "Apply agentic review fixes and add tests".
+
+## Round 2 — security and accessibility review of the live site
+
+**Date:** 2026-12-06. **Commit reviewed:** `9498288` (deployed site files from `b2d1f72`). **Prompt (exact, in `03_AI_Evidence.pdf`):** "Проверь код сайта на безопасность и доступность" ("Check the website code for security and accessibility").
+
+The agent read all HTML, JS, CSS and `.htaccess`, then checked its findings on the live site: response headers, directory listing, blocked files, cookies, the accessibility tree and a 320 px width on every page.
+
+| ID | Finding (agent) | Affects | Decision | My verification / reason |
+|----|-----------------|---------|----------|--------------------------|
+| R2-1 | At ≤ 380 px `.brand-name` is `display: none` and the "ZM" mark is `aria-hidden`, so the logo link has no accessible name. A screen reader says only "link". | NFR-03 (WCAG 2.4.4, 4.1.2) | ✅ **Accepted** | Reproduced on the live site at 320 px (empty link in the accessibility tree). The name is now hidden only visually. Rerun at 320 px: link name "Жандос Маханбетжан", no horizontal scroll. |
+| R2-2 | The privacy text says the site uses no cookies, but InfinityFree sets a `__test` anti-bot cookie for every visitor. | NFR-04, T2 honesty | ✏️ **Corrected** | Confirmed with `document.cookie` on the live site. The cookie comes from the host and cannot be removed on the free plan, so instead of removing it I corrected the privacy text in kk/ru/en: the host sets one technical cookie; the site itself does not use cookies. |
+| R2-3 | No `Strict-Transport-Security` header: the first `http://` visit can be intercepted before the redirect. | NFR-05 | ✅ **Accepted** | Header was missing in the live response. Added `max-age=31536000` **without** `includeSubDomains`, because `freepage.cc` is shared with other people's sites. |
+| R2-4 | Language buttons have the accessible names "KK", "RU", "EN"; `title` does not become the name, so screen readers spell the letters. | NFR-03, FR-03 | ✅ **Accepted** | Added a visually hidden full name ("KK — Қазақша"), so the visible text stays part of the name (WCAG 2.5.3). Accessibility tree checked; buttons stay 40 px wide. |
+| R2-5 | The selected language is shown only by background colour, which Windows high-contrast mode replaces. | NFR-03 (WCAG 1.4.1) | ✅ **Accepted** | Added a `forced-colors` rule with a border and underline. Not tested in high-contrast mode yet [TODO: check in Windows Settings → Accessibility → Contrast themes]. |
+
+**Checked and found correct:** CSP blocks inline and third-party scripts; framing is blocked; text is inserted only with `textContent`; `?lang=` is whitelisted; `mailto:` parameters are encoded; directory listing returns 403; `docs/`, `README.md` and `.gitignore` return 404; no third-party requests; no horizontal scroll at 320 px in kk and ru; form errors are linked with `aria-describedby` and `aria-invalid`; skip link, visible focus and reduced motion work.
+
+**Summary of round 2:** 4 accepted, 1 corrected. Live-site tests T-12, T-18 and T-19 still pass after the redeploy.
