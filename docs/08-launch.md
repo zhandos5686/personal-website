@@ -26,12 +26,30 @@
 
 | # | Screenshot | File |
 |---|------------|------|
-| 1 | Home page, desktop, address bar shows `https://` | [TODO] |
-| 2 | Same page in Kazakh on a phone | [TODO] |
-| 3 | Courses page in Russian on a phone | [TODO] |
-| 4 | Contact form showing validation errors | [TODO] |
-| 5 | Lighthouse report (mobile) | [TODO] |
-| 6 | Custom 404 page on the live site | [TODO] |
+| 1 | Home page, desktop 1280×800, English (captured from `https://zhandos-makhanbetzhan.freepage.cc/index.html`; headless capture has no address bar, HTTPS is shown by T-18) | `screenshots/1-home-desktop-en.png` |
+| 2 | Home page in Kazakh, phone size 375×812 (Chrome DevTools device emulation, not a real phone) | `screenshots/2-home-mobile-kk.png` |
+| 3 | Courses page in Russian, phone size 375×812 (device emulation) | `screenshots/3-courses-mobile-ru.png` |
+| 4 | Contact form after submitting an empty name, an invalid e-mail and an empty message | `screenshots/4-contact-errors-en.png` |
+| 5 | Lighthouse report (mobile) | [TODO: run Chrome DevTools → Lighthouse → Mobile on the live URL and save the screenshot] |
+| 6 | Custom 404 page on the live site, Russian (`/no-such-page`) | `screenshots/6-404-live-ru.png` |
+| 7 | Home page in Kazakh in Microsoft Edge (T-16) | `screenshots/7-edge-home-kk.png` |
+| 8 | Header in emulated Windows high-contrast mode: the selected language has a border and underline (R2-5) | `screenshots/8-forced-colors-header.png` |
+
+Screenshots 1–4 and 6–8 were captured on 2026-12-06 from the live site with headless Chrome/Edge through the Chrome DevTools Protocol.
+
+![Home page, desktop, English](screenshots/1-home-desktop-en.png)
+
+![Home page in Kazakh, phone size](screenshots/2-home-mobile-kk.png)
+
+![Courses page in Russian, phone size](screenshots/3-courses-mobile-ru.png)
+
+![Contact form with validation errors](screenshots/4-contact-errors-en.png)
+
+![Custom 404 page](screenshots/6-404-live-ru.png)
+
+![Home page in Kazakh in Microsoft Edge](screenshots/7-edge-home-kk.png)
+
+![Header in high-contrast mode](screenshots/8-forced-colors-header.png)
 
 ## 4. Hosting limitations
 

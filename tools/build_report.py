@@ -25,6 +25,9 @@ def inline(s):
     s = html.escape(s, quote=False)
     codes = []
     s = re.sub(r"`([^`]+)`", lambda m: codes.append(m.group(1)) or "\x00%d\x00" % (len(codes) - 1), s)
+    # ![alt](path) -> screenshot from docs/ (path relative to docs/)
+    s = re.sub(r"!\[([^\]]*)\]\(([^)]+)\)", lambda m: '<img class="shot" alt="%s" src="%s">'
+               % (m.group(1), (DOCS / m.group(2)).resolve().as_uri()), s)
     s = re.sub(r"\[([^\]]+)\]\(([^)]+)\)", r'<a href="\2">\1</a>', s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"(?<![\w*])\*(?!\s)(.+?)(?<!\s)\*(?![\w*])", r"<em>\1</em>", s)
@@ -126,6 +129,7 @@ a { color: #004d98; }
 .cover .sub { font-size: 14pt; color: #a50044; margin: 0 0 40px; }
 .cover table { width: auto; font-size: 11pt; } .cover td { border: 0; padding: 3px 18px 3px 0; }
 .note { font-size: 9pt; color: #555; }
+img.shot { display: block; max-width: 100%%; max-height: 115mm; border: 1px solid #c9c6bd; margin: 6px 0 2px; page-break-inside: avoid; }
 </style></head><body>
 <div class="cover">
 <h1>Personal Website — Engineering Report</h1>

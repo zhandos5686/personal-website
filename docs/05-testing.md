@@ -43,7 +43,7 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | T-13 Kazakh typography | KK version of Courses at 375 px | Kazakh letters render in the same sans-serif font | 1st run: serif fallback for `lang="kk"` → **DEF-01**; after fix OK | ✅ after fix |
 | T-14 Themes | Light and dark system theme | Readable, consistent | OK (screenshots) | ✅ |
 | T-15 Without JavaScript | `noscript.css` + English text in HTML | Content in English, navigation visible | Verified by code review and S-08/S-11 | ✅ |
-| T-16 Cross-browser | Chrome, Firefox, Edge desktop; Safari/Chrome on phone | Same behaviour | | ⏳ manual |
+| T-16 Cross-browser | Chrome, Firefox, Edge desktop; Safari/Chrome on phone | Same behaviour | 2026-12-06: Chrome and Edge (Windows) on the live site — same layout, kk/ru/en work (screenshots 1, 7). Firefox is not installed on my computer; phone browsers still to check [TODO] | ◐ partial |
 | T-17 Lighthouse | Chrome DevTools → Lighthouse (mobile) on the live URL | Accessibility ≥ 90, Performance ≥ 85 | | ⏳ manual |
 | T-18 HTTPS | Open `http://` address of the live site | 301 to `https://`, valid certificate | 2026-12-04: `http://` redirected to `https://`, certificate valid (InfinityFree system-wide certificate) | ✅ |
 | T-19 Live Cyrillic/UTF-8 | Open all 3 languages on the live site | No broken characters | 2026-12-04: Home in kk (`<html lang="kk">`, ә ғ қ ң ө ұ ү і shown in Segoe UI), Courses in ru, Contact in en; no console or CSP errors | ✅ |
@@ -72,7 +72,7 @@ Output of the last run: `14 checks, 14 passed, 0 failed`.
 | AC-17 | FR-12 | T-12 | ✅ |
 | — | NFR-05 Security | S-07, T-18, review R-4/R-5 | ✅ |
 | — | NFR-06 Performance | S-12, T-17 | ⏳ Lighthouse |
-| — | NFR-09 Compatibility | T-16 | ⏳ |
+| — | NFR-09 Compatibility | T-16 | ◐ Chrome, Edge ✅; Firefox, phone ⏳ |
 
 ## 4. Defects found and fixed
 
